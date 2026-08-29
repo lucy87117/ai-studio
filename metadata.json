@@ -1,0 +1,6 @@
+{
+  "name": "BootstrapStudio",
+  "description": "A modern, responsive web application built with Bootstrap 5 design concepts featuring interactive hero carousel, featured services, and product feature cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
